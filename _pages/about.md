@@ -28,7 +28,7 @@ My research focuses on **underwater information perception and processing （水
 
 I received my Ph.D. from the **Key Laboratory of Underwater Acoustic Communication and Marine Information Technology, Ministry of Education (水声通信与海洋信息技术教育部重点实验室)** at [Xiamen University (厦门大学)](https://www.xmu.edu.cn/), under the supervision of Professors [Cheng En (程恩)](https://baike.baidu.com/item/%E7%A8%8B%E6%81%A9/8595064) and [Yuan Fei (袁飞)](https://faculty.xmu.edu.cn/YF/zh_CN/index.htm). My postdoctoral co-supervisor is **Professor Chen Feng**. My research interests include underwater information acquisition, underwater visual reconstruction, and underwater intelligent perception and computing, with a particular focus on underwater physical imaging modeling, underwater image enhancement, underwater target detection, and polarization-based visual perception. My research aims to improve imaging quality and visual perception capabilities in complex underwater environments.
 
-In the fields of underwater visual reconstruction and intelligent image processing, I have published more than 10 papers in peer-reviewed journals, including **_IEEE Transactions on Geoscience and Remote Sensing_**, **_IEEE Journal of Oceanic Engineering_** and **_Signal Processing: Image Communication_**. I am currently the principal investigator of projects funded by the **Guangxi Key Research and Development Program** and the **China Postdoctoral Science Foundation**.
+In the fields of underwater visual reconstruction and intelligent image processing, I have published more than 10 papers in peer-reviewed journals, including **_IEEE Transactions on Geoscience and Remote Sensing_**, **_IEEE Journal of Oceanic Engineering_** and **_Signal Processing: Image Communication_**. I am currently the principal investigator of projects funded by the **National Natural Science Foundation of China**, **Guangxi Key Research and Development Program** and the **China Postdoctoral Science Foundation**.
 
 I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction_** and **_IEEE Signal Processing Letters_**.
 
@@ -43,21 +43,19 @@ I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *2026.08*: &nbsp;🎉🎉 I was awarded a grant from the National Natural Science Foundation of China!
 - *2026.05*: &nbsp;🎉🎉 A paper has been accepted for publication in _IEEE Transactions on Geoscience and Remote Sensing_!
 - *2026.03*: &nbsp;🎉🎉 A paper has been accepted for publication in _Journal of Marine Science and Engineering_!
 - *2025.12*: &nbsp;🎉🎉 I was awarded a grant from the Guangxi Key Research and Development Program!
 - *2025.12*: &nbsp;🎉🎉 I was awarded a grant from the China Postdoctoral Science Foundation!
 - *2025.05*: &nbsp;🎉🎉 A paper has been accepted for publication in _Journal of Real-Time Image Processing_!
 - *2025.02*: &nbsp;🎉🎉 A paper has been accepted for publication in _IEEE Journal of Oceanic Engineering_!
-- *2024.10*: &nbsp;🎉🎉 A paper has been accepted for publication in _IEEE Transactions on Geoscience and Remote Sensing_!
-- *2024.03*: &nbsp;🎉🎉 A paper has been accepted for publication in _Remote Sensing_!
-- *2023.04*: &nbsp;🎉🎉 A paper has been accepted for publication in _IEEE Journal of Oceanic Engineering_!
 
 <span class='anchor' id='projects'></span>
 # 💎 Research Projects
-- *2026.04 - Present*, **Guangxi Key Research and Development Program**, Intelligent Perception Technologies for Imaging Sonar in Cooperative AUV Formations, RMB 4.70 million, ongoing, **Principal Investigator**
-- *2026.01 - Present*, **China Postdoctoral Science Foundation**, Key Technologies for Underwater Scene Visual Reconstruction Integrating Physics-Based and Bio-Inspired Mechanisms, RMB 80,000, ongoing, **Principal Investigator**
-- *2021.01 - 2024.12*, **General Program of the National Natural Science Foundation of China (NSFC)**, End-to-End Underwater Image Transmission via Visual Perception and Optimization Learning, RMB 560,000, completed, **Technical Lead**
+- *2027.01 - 2029.12*, **National Natural Science Foundation of China**, RMB 300,000, ongoing, **Principal Investigator**
+- *2026.04 - Present*, **Guangxi Key Research and Development Program**, RMB 4.70 million, ongoing, **Principal Investigator**
+- *2026.01 - Present*, **China Postdoctoral Science Foundation**, RMB 80,000, ongoing, **Principal Investigator**
 
 <span class='anchor' id='publications'></span>
 # 📝 Publications 
