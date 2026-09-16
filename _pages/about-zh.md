@@ -26,7 +26,7 @@ lang: zh
 
 我于[厦门大学](https://www.xmu.edu.cn/)**水声通信与海洋信息技术教育部重点实验室**获得博士学位，师从[程恩教授](https://baike.baidu.com/item/%E7%A8%8B%E6%81%A9/8595064)和[袁飞教授](https://faculty.xmu.edu.cn/YF/zh_CN/index.htm)，博士后合作导师为**陈峰教授**。我的研究方向主要包括水下信息获取、水下视觉重建以及水下智能感知与计算，重点关注水下物理成像建模、水下图像增强、水下目标检测和偏振视觉感知等问题，致力于提升复杂水环境下的成像质量与视觉感知能力。
 
-在水下视觉重建与图像智能处理领域，我已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 和 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**广西重点研发计划项目**和**中国博士后科学基金面上资助项目**。
+在水下视觉重建与图像智能处理领域，我已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 和 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**国家自然科学青年基金**,**广西重点研发计划项目**和**中国博士后科学基金面上资助项目**。
 
 受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 和 **_IEEE Signal Processing Letters_** 等期刊的审稿人。
 
@@ -41,21 +41,19 @@ lang: zh
 
 <span class='anchor' id='zh-news'></span>
 # 🔥 最新动态
+- *2026.08*: &nbsp;🎉🎉 获批国家自然科学青年基金！
 - *2026.05*: &nbsp;🎉🎉 论文被 _IEEE Transactions on Geoscience and Remote Sensing_ 录用!
 - *2026.03*: &nbsp;🎉🎉 论文被 _Journal of Marine Science and Engineering_ 录用!
 - *2025.12*: &nbsp;🎉🎉 获批广西重点研发计划项目！
 - *2025.12*: &nbsp;🎉🎉 获批中国博士后科学基金项目！
 - *2025.05*: &nbsp;🎉🎉 论文被 _Journal of Real-Time Image Processing_ 录用!
 - *2025.02*: &nbsp;🎉🎉 论文被 _IEEE Journal of Oceanic Engineering_ 录用!
-- *2024.10*: &nbsp;🎉🎉 论文被 _IEEE Transactions on Geoscience and Remote Sensing_ 录用!
-- *2024.03*: &nbsp;🎉🎉 论文被 _Remote Sensing_ 录用!
-- *2023.04*: &nbsp;🎉🎉 论文被 _IEEE Journal of Oceanic Engineering_ 录用!
 
 <span class='anchor' id='zh-projects'></span>
 # 💎 科研项目
-- *2026.04 至今*, **广西重点研发计划项目**, 面向AUV编队协同的成像声纳智能感知技术研究, 470万元, 在研, **主持**
-- *2026.01 至今*, **中国博士后科学基金面上资助**, 融合物理-仿生机制的水下场景视觉重建关键技术研究, 8万元, 在研, **主持**
-- *2021.01 - 2024.12*, **国家自然科学基金面上项目**, 融合视觉感知与优化学习的水下图像端到端传输方法研究, 56万元, 结题, **技术负责人**
+- *2027.01-2029.12*, **国家自然科学青年基金**, 30万元, 在研, **主持**
+- *2026.04 至今*, **广西重点研发计划项目**, 470万元, 在研, **主持**
+- *2026.01 至今*, **中国博士后科学基金面上资助**, 8万元, 在研, **主持**
 
 <span class='anchor' id='zh-publications'></span>
 # 📝 论文发表
