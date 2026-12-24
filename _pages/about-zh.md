@@ -26,7 +26,7 @@ lang: zh
 
 于[厦门大学](https://www.xmu.edu.cn/)**水声通信与海洋信息技术教育部重点实验室**获得博士学位，师从[程恩教授](https://baike.baidu.com/item/%E7%A8%8B%E6%81%A9/8595064)和[袁飞教授](https://faculty.xmu.edu.cn/YF/zh_CN/index.htm)，博士后合作导师为**陈峰教授**。研究方向主要包括水下信息获取、水下视觉重建以及水下智能感知与计算，重点关注水下物理成像建模、水下图像增强、水下目标检测和偏振视觉感知等问题，致力于提升复杂水环境下的成像质量与视觉感知能力。
 
-在水下视觉重建与图像智能处理领域，我已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 及 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**国家自然科学青年基金**,**广西重点研发计划项目**,**中国博士后科学基金面上资助项目**及**广西自然科学基金“青苗人才”联合专项（A档）**。
+围绕水下视觉重建与图像智能处理领域，已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 及 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**国家自然科学青年基金**,**广西重点研发计划项目**,**中国博士后科学基金面上资助项目**及**广西自然科学基金“青苗人才”联合专项（A档）**。
 
 受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 及 **_IEEE Signal Processing Letters_** 等期刊审稿人；担任 **_IEEE MLMC_ 2026** 分会场主席（Session Chair），负责主持专题分会场、组织学术报告与问答交流。
 
