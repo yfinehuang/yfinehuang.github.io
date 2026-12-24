@@ -161,7 +161,7 @@ I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of 
 - *2017*, Top Ten Volunteer, Xiamen University
 - *2017*, Outstanding Teacher and Advanced Individual for Volunteer Teaching 
 
-# ⚡ Social and Academic Services
+# ⚡ Social & Academic Services
 - Session Chair, IEEE MLMC 2026
 - *2016.08 - 2017.08*, Volunteer Teacher, Hui Middle School of Haiyuan County, Ningxia, under the Graduate Volunteer Teaching Program jointly organized by the Central Committee of the Communist Youth League of China and the Ministry of Education
 
