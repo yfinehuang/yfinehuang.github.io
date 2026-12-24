@@ -24,13 +24,13 @@ redirect_from:
   <a href="/zh/" target="_self">中文</a>
 </div>
 
-My research focuses on **underwater information perception and processing （水下信息感知与处理）**. I am currently an Associate Professor at the School of Information and Communication Engineering, [Guilin University of Electronic Technology (桂林电子科技大学)](https://www.guet.edu.cn/). I welcome academic exchange and research collaboration in related fields. Please feel free to contact me at [yfhuang@guet.edu.cn](mailto:yfhuang@guet.edu.cn). I am recruiting master's students and warmly welcome applicants interested in underwater vision, underwater intelligent perception, and related research areas to join my group!
+My research focuses on **underwater information perception and processing （水下信息感知与处理）**. I am currently an Associate Professor and Master’s Supervisor at the School of Information and Communication Engineering, [Guilin University of Electronic Technology (桂林电子科技大学)](https://www.guet.edu.cn/), and was selected for the **Guangxi Postdoctoral Innovation Talent Support Program (Tier A)**. I welcome academic exchange and research collaboration in related fields. Please feel free to contact me at [yfhuang@guet.edu.cn](mailto:yfhuang@guet.edu.cn). I am recruiting master's students and warmly welcome applicants interested in underwater vision, underwater intelligent perception, and related research areas to join my group!
 
 I received my Ph.D. from the **Key Laboratory of Underwater Acoustic Communication and Marine Information Technology, Ministry of Education (水声通信与海洋信息技术教育部重点实验室)** at [Xiamen University (厦门大学)](https://www.xmu.edu.cn/), under the supervision of Professors [Cheng En (程恩)](https://baike.baidu.com/item/%E7%A8%8B%E6%81%A9/8595064) and [Yuan Fei (袁飞)](https://faculty.xmu.edu.cn/YF/zh_CN/index.htm). My postdoctoral co-supervisor is **Professor Chen Feng**. My research interests include underwater information acquisition, underwater visual reconstruction, and underwater intelligent perception and computing, with a particular focus on underwater physical imaging modeling, underwater image enhancement, underwater target detection, and polarization-based visual perception. My research aims to improve imaging quality and visual perception capabilities in complex underwater environments.
 
-In the fields of underwater visual reconstruction and intelligent image processing, I have published more than 10 papers in peer-reviewed journals, including **_IEEE Transactions on Geoscience and Remote Sensing_**, **_IEEE Journal of Oceanic Engineering_** and **_Signal Processing: Image Communication_**. I am currently the principal investigator of projects funded by the **National Natural Science Foundation of China**, **Guangxi Key Research and Development Program** and the **China Postdoctoral Science Foundation**.
+In the fields of underwater visual reconstruction and intelligent image processing, I have published more than 10 papers in peer-reviewed journals, including **_IEEE Transactions on Geoscience and Remote Sensing_**, **_IEEE Journal of Oceanic Engineering_** and **_Signal Processing: Image Communication_**. I am currently the principal investigator of projects funded by the **National Natural Science Foundation of China**, **Guangxi Key Research and Development Program**, **China Postdoctoral Science Foundation**, and **Guangxi Natural Science Foundation "Young Talent" Joint Special Program (Tier A)**.
 
-I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction_** and **_IEEE Signal Processing Letters_**.
+Invited reviewer for journals including **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction**, and **_IEEE Signal Processing Letters_**. Served as Session Chair for **_IEEE MLMC 2026_**.
 
 # 📖 Education Experience
 - *2020.09 - 2024.12*, PhD, Key Laboratory of Underwater Acoustic Communication and Marine Information Technology, Ministry of Education, Xiamen University. 
@@ -43,16 +43,15 @@ I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 I was awarded a grant from the Guangxi Natural Science Foundation "Young Talent" Joint Special Program (Tier A)!
 - *2026.08*: &nbsp;🎉🎉 I was awarded a grant from the National Natural Science Foundation of China!
 - *2026.05*: &nbsp;🎉🎉 A paper has been accepted for publication in _IEEE Transactions on Geoscience and Remote Sensing_!
-- *2026.03*: &nbsp;🎉🎉 A paper has been accepted for publication in _Journal of Marine Science and Engineering_!
 - *2025.12*: &nbsp;🎉🎉 I was awarded a grant from the Guangxi Key Research and Development Program!
 - *2025.12*: &nbsp;🎉🎉 I was awarded a grant from the China Postdoctoral Science Foundation!
-- *2025.05*: &nbsp;🎉🎉 A paper has been accepted for publication in _Journal of Real-Time Image Processing_!
-- *2025.02*: &nbsp;🎉🎉 A paper has been accepted for publication in _IEEE Journal of Oceanic Engineering_!
 
 <span class='anchor' id='projects'></span>
 # 💎 Research Projects
+- *2027.01 - 2029.12*, **Guangxi Natural Science Foundation "Young Talent" Joint Special Program (Tier A)**, RMB 300,000, ongoing, **Principal Investigator**
 - *2027.01 - 2029.12*, **National Natural Science Foundation of China**, RMB 300,000, ongoing, **Principal Investigator**
 - *2026.04 - Present*, **Guangxi Key Research and Development Program**, RMB 4.70 million, ongoing, **Principal Investigator**
 - *2026.01 - Present*, **China Postdoctoral Science Foundation**, RMB 80,000, ongoing, **Principal Investigator**
@@ -138,6 +137,8 @@ I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video
 <span class='anchor' id='patents'></span>
 # ⭐ Patents
 - [Published] A Method for Turbid Underwater Image Enhancement via Global-Local Polarimetric Feature Fusion, **Yifan Huang**, Qiang Zhou, Feng Chen, Yachen Liu, Zhe Chen, Changling Wu, Linchi Tang, 2026
+- [Published] Deformable Scanning-Based Image Semantic Communication Method and Apparatus, Yachen Liu, Chaoyue Luo, Junyi Wang, **Yifan Huang**, Yanlong Li, Anwen Liao, 2026
+- [Published] Vision-Aided Underwater Wireless Optical Channel State Sensing and Parameter Adaptive Method, Yachen Liu, Chenxi Li, Yifu Huang, **Yifan Huang**, Zhenghao Cui, Junyi Wang, 2026
 - [Published] An Nth-Order Omnidirectional Steerable Differential Beamformer with Controllable Nulls and Its Design Method, Feng Chen, Linchi Tang, **Yifan Huang**, Rui Zhang, Yukun Chen, Yongsheng Li, Zhe Chen, Jie Peng, Changling Wu, Baojin Han, Licong Xie, 2025
 - [Published] A Steerable Beamforming Method for Arbitrary Small-Aperture Planar Vector-Sensor Arrays, Feng Chen, Zhe Chen, Baojin Han, **Yifan Huang**, Hongbing Qiu, Junyi Wang, Jie Peng, Yanlong Li, Linchi Tang, Licong Xie, 2025
 - [Published] A Half-Spectral Search DOA Estimation Method Based on Eigenvalue Gradient Jumps, Feng Chen, Baojin Han, **Yifan Huang**, Rui Zhang, Yukun Chen, Yongsheng Li, Zhe Chen, Jie Peng, Changling Wu, Linchi Tang, Licong Xie, 2025
@@ -146,8 +147,9 @@ I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video
 
 <span class='anchor' id='academic-activities'></span>
 # 💬 Invited Talks & Presentations
-- *2025.11*, “Underwater Intelligent Perception and the Journey of Scientific Research,” General Education Lecture Series, Guilin University of Electronic Technology
-- *2023.11*, “Underwater Image Enhancement Based on Zero-Reference Deep Networks,” the 6th National Symposium on Marine Optical Technology, **Outstanding Student Presentation Award**
+- *2026.10*, “Intelligent Information Processing in Complex Underwater Environments”, AI Postdoctoral Academic Exchange Forum, "Smart Guangxi, AI Dialogue"
+- *2025.11*, “Underwater Intelligent Perception and the Journey of Scientific Research”, General Education Lecture Series, Guilin University of Electronic Technology
+- *2023.11*, “Underwater Image Enhancement Based on Zero-Reference Deep Networks”, the 6th National Symposium on Marine Optical Technology, **Outstanding Student Presentation Award**
 
 <span class='anchor' id='honors'></span>
 # 🥇 Honors & Awards
@@ -156,7 +158,8 @@ I serve as a reviewer for **_IEEE Transactions on Circuits and Systems for Video
 - *2018*, National Second Prize and East China Regional First Prize, the 14th “GigaDevice Cup” China Graduate Electronics Design Contest
 - *2017*, Top Ten Volunteer, Xiamen University
 
-# ⚡ Social Services
+# ⚡ Social and Academic Services
+- Session Chair, IEEE MLMC 2026
 - *2016.08 - 2017.08*, Volunteer Teacher, Hui Middle School of Haiyuan County, Ningxia, under the Graduate Volunteer Teaching Program jointly organized by the Central Committee of the Communist Youth League of China and the Ministry of Education
 
 <!-- rebuild pages -->
