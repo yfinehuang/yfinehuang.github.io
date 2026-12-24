@@ -30,6 +30,8 @@ lang: zh
 
 受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 及 **_IEEE Signal Processing Letters_** 等期刊审稿人；担任 **_IEEE MLMC 2026_** 分会场主席（Session Chair），负责主持专题分会场、组织学术报告与问答交流。
 
+曾入选厦门大学第十八届研究生支教团，赴宁夏开展为期一年的支教志愿服务。厦门大学研究生支教团获评全国最佳志愿服务组织，其先锋团支部获评全国五四红旗团支部。
+
 # 📖 教育经历
 - *2020.09 - 2024.12*, 博士，厦门大学 水声通信与海洋信息技术教育部重点实验室
 - *2017.09 - 2020.06*, 硕士，厦门大学 水声通信与海洋信息技术教育部重点实验室
