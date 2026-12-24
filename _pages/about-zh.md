@@ -28,7 +28,7 @@ lang: zh
 
 围绕水下视觉重建与图像智能处理领域，已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 及 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**国家自然科学青年基金**,**广西重点研发计划项目**,**中国博士后科学基金面上资助项目**及**广西自然科学基金“青苗人才”联合专项（A档）**。
 
-受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 及 **_IEEE Signal Processing Letters_** 等期刊审稿人；担任 **_IEEE MLMC 2026_** 分会场主席（Session Chair），负责主持专题分会场、组织学术报告与问答交流。
+受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 及 **_IEEE Signal Processing Letters_** 等期刊审稿人；担任 **_IEEE MLMC 2026_** 分会场主席（Session Chair）。
 
 曾入选厦门大学第十八届研究生支教团，赴宁夏开展为期一年的支教志愿服务。厦门大学研究生支教团获评**全国最佳志愿服务组织**，其先锋团支部获评**全国五四红旗团支部**。
 
