@@ -30,7 +30,7 @@ I received my Ph.D. from the **Key Laboratory of Underwater Acoustic Communicati
 
 In the fields of underwater visual reconstruction and intelligent image processing, I have published more than 10 papers in peer-reviewed journals, including **_IEEE Transactions on Geoscience and Remote Sensing_**, **_IEEE Journal of Oceanic Engineering_** and **_Signal Processing: Image Communication_**. I am currently the principal investigator of projects funded by the **National Natural Science Foundation of China**, **Guangxi Key Research and Development Program**, **China Postdoctoral Science Foundation**, and **Guangxi Natural Science Foundation "Young Talent" Joint Special Program (Tier A)**.
 
-Invited reviewer for journals including **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction**, and **_IEEE Signal Processing Letters_**. Served as Session Chair for **_IEEE MLMC 2026_**.
+Invited reviewer for journals including **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction_**, and **_IEEE Signal Processing Letters_**. Served as Session Chair for **_IEEE MLMC 2026_**.
 
 I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of Xiamen University and spent one year on volunteer teaching service in Ningxia. The Xiamen University Postgraduate Volunteer Teaching Corps has been recognized as a **National Outstanding Volunteer Service Organization**, and its Pioneer Youth League Branch was awarded the title of **National May Fourth Red Youth League Branch**.
 
