@@ -22,13 +22,13 @@ lang: zh
   <span class="lang-current">中文</span>
 </div>
 
-我主要从事**水下信息感知与处理**研究，现任[桂林电子科技大学](https://www.guet.edu.cn/)信息与通信学院副教授。欢迎围绕相关研究方向开展学术交流与科研合作，可通过邮箱 [yfhuang@guet.edu.cn](mailto:yfhuang@guet.edu.cn) 与我联系。长期招收硕士研究生，欢迎对水下视觉、水下信息智能感知及相关研究方向感兴趣的同学报考并加入课题组！
+主要从事**水下信息感知与处理**研究，现任[桂林电子科技大学](https://www.guet.edu.cn/)信息与通信学院副教授、硕士生导师，入选**广西博士后创新人才支持计划（A档）**。欢迎围绕相关研究方向开展学术交流与科研合作，可通过邮箱 [yfhuang@guet.edu.cn](mailto:yfhuang@guet.edu.cn) 与我联系。长期招收硕士研究生，欢迎对水下视觉、水下信息智能感知及相关研究方向感兴趣的同学报考并加入课题组！
 
-我于[厦门大学](https://www.xmu.edu.cn/)**水声通信与海洋信息技术教育部重点实验室**获得博士学位，师从[程恩教授](https://baike.baidu.com/item/%E7%A8%8B%E6%81%A9/8595064)和[袁飞教授](https://faculty.xmu.edu.cn/YF/zh_CN/index.htm)，博士后合作导师为**陈峰教授**。我的研究方向主要包括水下信息获取、水下视觉重建以及水下智能感知与计算，重点关注水下物理成像建模、水下图像增强、水下目标检测和偏振视觉感知等问题，致力于提升复杂水环境下的成像质量与视觉感知能力。
+于[厦门大学](https://www.xmu.edu.cn/)**水声通信与海洋信息技术教育部重点实验室**获得博士学位，师从[程恩教授](https://baike.baidu.com/item/%E7%A8%8B%E6%81%A9/8595064)和[袁飞教授](https://faculty.xmu.edu.cn/YF/zh_CN/index.htm)，博士后合作导师为**陈峰教授**。研究方向主要包括水下信息获取、水下视觉重建以及水下智能感知与计算，重点关注水下物理成像建模、水下图像增强、水下目标检测和偏振视觉感知等问题，致力于提升复杂水环境下的成像质量与视觉感知能力。
 
-在水下视觉重建与图像智能处理领域，我已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 和 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**国家自然科学青年基金**,**广西重点研发计划项目**和**中国博士后科学基金面上资助项目**。
+在水下视觉重建与图像智能处理领域，我已在 **_IEEE Transactions on Geoscience and Remote Sensing_**、**_IEEE Journal of Oceanic Engineering_** 及 **_Signal Processing: Image Communication_** 等国内外期刊发表论文10余篇。现主持**国家自然科学青年基金**,**广西重点研发计划项目**,**中国博士后科学基金面上资助项目**及**广西自然科学基金“青苗人才”联合专项（A档）**。
 
-受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 和 **_IEEE Signal Processing Letters_** 等期刊的审稿人。
+受邀担任 **_IEEE Transactions on Circuits and Systems for Video Technology_**、**_CCF Transactions on Pervasive Computing and Interaction_** 及 **_IEEE Signal Processing Letters_** 等期刊审稿人；担任 **_IEEE MLMC_ 2026** 分会场主席（Session Chair），负责主持专题分会场、组织学术报告与问答交流。
 
 # 📖 教育经历
 - *2020.09 - 2024.12*, 博士，厦门大学 水声通信与海洋信息技术教育部重点实验室
@@ -41,16 +41,15 @@ lang: zh
 
 <span class='anchor' id='zh-news'></span>
 # 🔥 最新动态
+- *2026.12*: &nbsp;🎉🎉 获批广西自然科学基金“青苗人才”联合专项（A档）！
 - *2026.08*: &nbsp;🎉🎉 获批国家自然科学青年基金！
 - *2026.05*: &nbsp;🎉🎉 论文被 _IEEE Transactions on Geoscience and Remote Sensing_ 录用!
-- *2026.03*: &nbsp;🎉🎉 论文被 _Journal of Marine Science and Engineering_ 录用!
 - *2025.12*: &nbsp;🎉🎉 获批广西重点研发计划项目！
 - *2025.12*: &nbsp;🎉🎉 获批中国博士后科学基金项目！
-- *2025.05*: &nbsp;🎉🎉 论文被 _Journal of Real-Time Image Processing_ 录用!
-- *2025.02*: &nbsp;🎉🎉 论文被 _IEEE Journal of Oceanic Engineering_ 录用!
 
 <span class='anchor' id='zh-projects'></span>
 # 💎 科研项目
+- *2027.01-2029.12*, **广西自然科学基金“青苗人才”联合专项（A档）**, 30万元, 在研, **主持**
 - *2027.01-2029.12*, **国家自然科学青年基金**, 30万元, 在研, **主持**
 - *2026.04 至今*, **广西重点研发计划项目**, 470万元, 在研, **主持**
 - *2026.01 至今*, **中国博士后科学基金面上资助**, 8万元, 在研, **主持**
@@ -136,6 +135,8 @@ lang: zh
 <span class='anchor' id='zh-patents'></span>
 # ⭐ 发明专利
 - [公开] 一种融合全局-局部偏振特征的水下浑浊图像增强方法, **黄一凡**, 周强, 陈峰, 刘亚琛, 陈哲, 吴昌灵, 唐林驰, 2026
+- [公开] 基于可变形扫描的图像语义通信方法及装置, 刘亚琛, 罗超月, 王俊义, **黄一凡**, 李燕龙, 廖安文, 2026
+- [公开] 视觉辅助的水下无线光信道状态感知与参数自适应方法, 刘亚琛, 李晨曦, 黄以富, **黄一凡**, 崔正浩, 王俊义, 2026
 - [公开] 具有可控零点的N阶全向可调差分波束形成器及设计方法, 陈峰, 唐林驰, **黄一凡**, 张睿, 陈玉坤, 黎永生, 陈哲, 彭捷, 吴昌灵, 韩宝进, 谢礼聪, 2025
 - [公开] 一种矢量小孔径任意平面阵列可调向波束形成方法, 陈峰, 陈哲, 韩宝进, **黄一凡**, 仇洪冰, 王俊义, 彭捷, 李燕龙, 唐林驰, 谢礼聪, 2025
 - [公开] 一种基于特征值梯度跃变的半谱搜索DOA估计方法, 陈峰, 韩宝进, **黄一凡**, 张睿, 陈玉坤, 黎永生, 陈哲, 彭捷, 吴昌灵, 唐林驰, 谢礼聪, 2025
@@ -144,6 +145,7 @@ lang: zh
 
 <span class='anchor' id='zh-academic-activities'></span>
 # 💬 特邀报告与学术交流
+- *2026.11*, "复杂水下环境中的智能信息处理", “数智广西共话AI”人工智能博士后学术交流活动
 - *2025.11*, "水下智能感知与科研探索之旅", 桂电论坛通识教育讲座计划 
 - *2023.11*, "基于零参考深度网络的水下图像增强", 第六届全国海洋光学技术交流会优秀学生报告
 
@@ -155,7 +157,8 @@ lang: zh
 - *2017*, 厦门大学十佳志愿者
 - *2017*, 支教工作优秀教师、先进个人
 
-# 💕 社会服务
+# 💕 社会与学术服务
+- 分会场主席（Session Chair），IEEE MLMC 2026
 - *2016.08 - 2017.08*，参加由共青团中央、教育部组织的中国青年志愿者扶贫接力计划研究生支教团，在宁夏回族自治区中卫市海原县回民中学开展支教服务
 
 <!-- rebuild pages -->
