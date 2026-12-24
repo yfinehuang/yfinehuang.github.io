@@ -32,6 +32,8 @@ In the fields of underwater visual reconstruction and intelligent image processi
 
 Invited reviewer for journals including **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction**, and **_IEEE Signal Processing Letters_**. Served as Session Chair for **_IEEE MLMC 2026_**.
 
+I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of Xiamen University and spent one year on volunteer teaching service in Ningxia. The Xiamen University Postgraduate Volunteer Teaching Corps has been recognized as a National Outstanding Volunteer Service Organization, and its Pioneer Youth League Branch was awarded the title of National May Fourth Red Youth League Branch.
+
 # 📖 Education Experience
 - *2020.09 - 2024.12*, PhD, Key Laboratory of Underwater Acoustic Communication and Marine Information Technology, Ministry of Education, Xiamen University. 
 - *2017.09 - 2020.06*, Master, Key Laboratory of Underwater Acoustic Communication and Marine Information Technology, Ministry of Education, Xiamen University.
