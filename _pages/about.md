@@ -32,7 +32,7 @@ In the fields of underwater visual reconstruction and intelligent image processi
 
 Invited reviewer for journals including **_IEEE Transactions on Circuits and Systems for Video Technology_**, **_CCF Transactions on Pervasive Computing and Interaction**, and **_IEEE Signal Processing Letters_**. Served as Session Chair for **_IEEE MLMC 2026_**.
 
-I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of Xiamen University and spent one year on volunteer teaching service in Ningxia. The Xiamen University Postgraduate Volunteer Teaching Corps has been recognized as a National Outstanding Volunteer Service Organization, and its Pioneer Youth League Branch was awarded the title of National May Fourth Red Youth League Branch.
+I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of Xiamen University and spent one year on volunteer teaching service in Ningxia. The Xiamen University Postgraduate Volunteer Teaching Corps has been recognized as a **National Outstanding Volunteer Service Organization**, and its Pioneer Youth League Branch was awarded the title of **National May Fourth Red Youth League Branch**.
 
 # 📖 Education Experience
 - *2020.09 - 2024.12*, PhD, Key Laboratory of Underwater Acoustic Communication and Marine Information Technology, Ministry of Education, Xiamen University. 
@@ -53,8 +53,8 @@ I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of 
 
 <span class='anchor' id='projects'></span>
 # 💎 Research Projects
-- *2027.01 - 2029.12*, **Guangxi Natural Science Foundation "Young Talent" Joint Special Program (Tier A)**, RMB 300,000, ongoing, **Principal Investigator**
 - *2027.01 - 2029.12*, **National Natural Science Foundation of China**, RMB 300,000, ongoing, **Principal Investigator**
+- *2027.01 - 2029.12*, **Guangxi Natural Science Foundation "Young Talent" Joint Special Program (Tier A)**, RMB 300,000, ongoing, **Principal Investigator**
 - *2026.04 - Present*, **Guangxi Key Research and Development Program**, RMB 4.70 million, ongoing, **Principal Investigator**
 - *2026.01 - Present*, **China Postdoctoral Science Foundation**, RMB 80,000, ongoing, **Principal Investigator**
 
