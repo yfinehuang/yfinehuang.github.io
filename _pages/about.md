@@ -159,6 +159,7 @@ I was selected as a member of the 18th Postgraduate Volunteer Teaching Corps of 
 - *2018*, Second Prize, the 4th China Graduate Mobile Terminal Application Design Innovation Competition
 - *2018*, National Second Prize and East China Regional First Prize, the 14th “GigaDevice Cup” China Graduate Electronics Design Contest
 - *2017*, Top Ten Volunteer, Xiamen University
+- *2017*, Outstanding Teacher and Advanced Individual for Volunteer Teaching 
 
 # ⚡ Social and Academic Services
 - Session Chair, IEEE MLMC 2026
